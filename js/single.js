@@ -13,7 +13,7 @@
     if (back) back.onclick = () => { try { speechSynthesis.cancel(); } catch (e) { /* 지원하지 않는 브라우저 */ } A.start(); };
     const gear = A.parent.button();
     gear.classList.add('pright');
-    const book = el('button', 'btn bookbtn', `📒 <b>스티커북</b> <span>${A.stickers.total()} / ${A.stickers.all()}</span>`);
+    const book = el('button', 'btn bookbtn', `${A.uiIcon('star')} <b>스티커북</b> <span>${A.stickers.total()} / ${A.stickers.all()}</span>`);
     book.onclick = () => A.stickers.book(A.home);
     page.append(gear, book, el('div', 'credit small', '<i class="igicon"></i>instagram <b>@alicemom80</b>'));
   };

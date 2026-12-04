@@ -330,3 +330,8 @@ html, body { margin: 0; height: 100%; color: var(--ink);
 /* 주제 하나짜리 앱: 부모 메뉴 ⚙ 는 오른쪽 위로 (왼쪽 위는 뒤로 가기 버튼) */
 .pwrap.pright { left: auto; right: 0; }
 .pwrap.pright .ptip { left: auto; right: 60px; }
+
+/* 쿠니네 앱과 같은 동그란 그림 버튼 (images/ui) */
+.uibtn { background: none !important; border: 0 !important; box-shadow: none !important; padding: 0 !important; overflow: visible; }
+.uibtn .uiico { width: 100%; height: 100%; object-fit: contain; display: block; pointer-events: none; filter: drop-shadow(0 3px 2px rgba(0, 0, 0, .22)); }
+.bookbtn .uiico { width: 1.5em; height: 1.5em; pointer-events: none; }

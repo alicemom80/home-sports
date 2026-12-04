@@ -1,5 +1,5 @@
 // 한 번 열면 인터넷 없이도 열리도록 파일을 저장해 두는 서비스 워커
-const CACHE = 'eng-sports-v4';
+const CACHE = 'eng-sports-v5';
 const CACHE_PREFIX = 'eng-sports-';   // 이 앱의 캐시만 정리한다 (같은 기기의 다른 앱 캐시는 건드리지 않는다)
 const FILES = [
   './', 'index.html', 'manifest.json', 'css/style.css', 'fonts/Jua.woff2', 'libs/confetti.js',
@@ -13,7 +13,7 @@ const FILES = [
   'images/bubbles.webp',
   'images/confetti.webp',
   'images/drum.webp', 'images/eight.webp',
-  'images/eightoclock.webp', 'images/elephant.webp', 'images/rabbit-sleepy.webp',
+  'images/eightoclock.webp', 'images/elephant.webp', 'images/rabbit-sleepy.webp', 'images/ui/back.webp', 'images/ui/home.webp', 'images/ui/play.webp', 'images/ui/settings.webp', 'images/ui/speaker.webp', 'images/ui/star.webp',
   'images/five.webp', 'images/fiveoclock.webp', 'images/footprints.webp', 'images/four.webp', 'images/fouroclock.webp',
   'images/girl.webp', 'images/guitar.webp', 'images/headphones.webp',
   'images/hockey.webp', 'images/hot.webp',
